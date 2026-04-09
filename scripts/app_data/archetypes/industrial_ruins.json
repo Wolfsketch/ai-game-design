@@ -1,0 +1,52 @@
+{
+  "archetype_id": "industrial_ruins",
+  "display_name": "Industriële ruïnes",
+  "tile_category": "industrial",
+  "prompt_template": "square modular post-apocalyptic game tile, ruined industrial zone, collapsed factory structures, pipes, tanks, debris, semi-isometric view, Fallout-art-style, readable layout, {extra}",
+  "negative_prompt": "vegetation, lush, cube base, text, watermark, tiny unreadable mess",
+  "composition_notes": "Industrial structures center. Pipes and tanks as props. Open corners.",
+  "reference_categories": [
+    "industrial",
+    "ruins",
+    "barrels",
+    "crates",
+    "debris"
+  ],
+  "default_density": "medium",
+  "default_clutter_level": 4,
+  "open_center": false,
+  "road_role": "optional",
+  "poi_role": "secondary",
+  "allowed_edge_patterns": {
+    "north": [
+      "industrial_edge",
+      "open",
+      "road_out"
+    ],
+    "east": [
+      "industrial_edge",
+      "open",
+      "road_out"
+    ],
+    "south": [
+      "industrial_edge",
+      "open",
+      "road_out"
+    ],
+    "west": [
+      "industrial_edge",
+      "open",
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "center",
+    "edge",
+    "special"
+  ],
+  "default_tags": [
+    "industrial",
+    "ruins",
+    "factory"
+  ]
+}

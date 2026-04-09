@@ -1,0 +1,44 @@
+{
+  "archetype_id": "crater_zone",
+  "display_name": "Kratergebied",
+  "tile_category": "terrain",
+  "prompt_template": "square modular post-apocalyptic game tile, bomb crater zone, scorched earth, debris scattered around craters, semi-isometric view, Fallout-art-style, desolate, {extra}",
+  "negative_prompt": "buildings, vegetation, fences, water, text, watermark, cube base",
+  "composition_notes": "1-2 craters visible. Scorched terrain. Debris around edges of craters.",
+  "reference_categories": [
+    "debris",
+    "rocks"
+  ],
+  "default_density": "sparse",
+  "default_clutter_level": 2,
+  "open_center": true,
+  "road_role": "none",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "open",
+      "wasteland_plain"
+    ],
+    "east": [
+      "open",
+      "wasteland_plain"
+    ],
+    "south": [
+      "open",
+      "wasteland_plain"
+    ],
+    "west": [
+      "open",
+      "wasteland_plain"
+    ]
+  },
+  "tile_role_suggestions": [
+    "center",
+    "transition"
+  ],
+  "default_tags": [
+    "crater",
+    "terrain",
+    "wasteland"
+  ]
+}

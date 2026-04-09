@@ -1,0 +1,26 @@
+{
+  "asset_id": "barrels_barrel_test_01_27d2d0",
+  "display_name": "Barrel Test 01",
+  "category": "barrels",
+  "original_filename": "barrel_test_01",
+  "safe_stem": "barrel_test_01",
+  "source_filename": "source",
+  "source_path": "assets\\barrels\\barrels_barrel_test_01_27d2d0\\source",
+  "transformed_paths": [],
+  "preview_paths": [],
+  "tags": [
+    "barrel",
+    "rust",
+    "metal"
+  ],
+  "style_notes": "post apocalyptic, fallout, semi isometric prop",
+  "scale_hint": "tiny_prop",
+  "allowed_archetypes": [],
+  "allowed_tile_roles": [
+    "any"
+  ],
+  "status": "raw",
+  "source": "uploaded",
+  "added_timestamp": 1775735523.4308784,
+  "updated_timestamp": 1775735523.430879
+}

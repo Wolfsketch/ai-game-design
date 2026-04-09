@@ -1,0 +1,45 @@
+{
+  "archetype_id": "bunker_poi",
+  "display_name": "Bunker / POI",
+  "tile_category": "poi",
+  "prompt_template": "square modular post-apocalyptic game tile, underground bunker entrance, main point of interest, concrete structure, hatch, semi-isometric view, clear readable landmark, Fallout-art-style, {extra}",
+  "negative_prompt": "vegetation, pedestal, cube base, text, watermark, tiny unreadable details, clutter",
+  "composition_notes": "Bunker hatch center. Clear entrance. Open perimeter for approach.",
+  "reference_categories": [
+    "bunker_parts",
+    "buildings",
+    "fences"
+  ],
+  "default_density": "low",
+  "default_clutter_level": 2,
+  "open_center": false,
+  "road_role": "access",
+  "poi_role": "primary",
+  "allowed_edge_patterns": {
+    "north": [
+      "open",
+      "road_out"
+    ],
+    "east": [
+      "open",
+      "road_out"
+    ],
+    "south": [
+      "open",
+      "road_out"
+    ],
+    "west": [
+      "open",
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "poi",
+    "center"
+  ],
+  "default_tags": [
+    "bunker",
+    "poi",
+    "landmark"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "default_positive_prompt": "square modular post-apocalyptic game tile, readable layout, semi-isometric strategy game asset, one main structure, low clutter, large open ground space, centered composition, clean outer edges",
+  "default_negative_prompt": "visible underside, pedestal, cube base, cropped object, clutter, noisy composition, tiny unreadable props everywhere, text, watermark, ui, border clipping",
+  "width": 768,
+  "height": 768,
+  "steps": 30,
+  "guidance_scale": 8.0
+}

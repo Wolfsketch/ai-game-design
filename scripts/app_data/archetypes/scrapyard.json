@@ -1,0 +1,47 @@
+{
+  "archetype_id": "scrapyard",
+  "display_name": "Schroothoop",
+  "tile_category": "industrial",
+  "prompt_template": "square modular post-apocalyptic game tile, scrapyard, rusted cars stacked, metal debris piles, semi-isometric view, cluttered but readable, Fallout-art-style, {extra}",
+  "negative_prompt": "vegetation, lush, text, watermark, tiny unreadable details, cube base",
+  "composition_notes": "Dense props, but clear overall read. Cars and metal stacks as focal points.",
+  "reference_categories": [
+    "cars",
+    "vehicles",
+    "debris",
+    "industrial",
+    "barrels"
+  ],
+  "default_density": "dense",
+  "default_clutter_level": 5,
+  "open_center": false,
+  "road_role": "none",
+  "poi_role": "secondary",
+  "allowed_edge_patterns": {
+    "north": [
+      "industrial_edge",
+      "open"
+    ],
+    "east": [
+      "industrial_edge",
+      "open"
+    ],
+    "south": [
+      "industrial_edge",
+      "open"
+    ],
+    "west": [
+      "industrial_edge",
+      "open"
+    ]
+  },
+  "tile_role_suggestions": [
+    "center",
+    "special"
+  ],
+  "default_tags": [
+    "scrapyard",
+    "industrial",
+    "vehicles"
+  ]
+}

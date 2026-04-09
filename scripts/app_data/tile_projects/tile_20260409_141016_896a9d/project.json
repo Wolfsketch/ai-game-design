@@ -1,0 +1,62 @@
+{
+  "tile_id": "tile_20260409_141016_896a9d",
+  "archetype_id": "building_small",
+  "tile_role": "center",
+  "edge_n": "open",
+  "edge_e": "open",
+  "edge_s": "open",
+  "edge_w": "open",
+  "composition": {
+    "center_openness": 0.7,
+    "clutter_amount": 2,
+    "num_main_structures": 1,
+    "open_center": true,
+    "allow_road": false,
+    "road_direction": "",
+    "allow_settlement": false,
+    "settlement_density": "",
+    "allow_poi": false,
+    "poi_zone": null,
+    "playable_area_priority": true,
+    "preferred_prop_categories": [],
+    "forbidden_categories": [],
+    "industrial_intensity": 0,
+    "ruined_intensity": 2
+  },
+  "mode": "txt2img",
+  "prompt": "square modular post-apocalyptic game tile, small ruined building, semi-isometric view, one central structure, open ground perimeter, readable game asset, Fallout-art-style, large open playable center area",
+  "negative_prompt": "vegetation, pedestal, cube base, cropped, text, watermark, clutter",
+  "generation_params": {
+    "width": 768,
+    "height": 768,
+    "steps": 30,
+    "guidance_scale": 8.0,
+    "mode": "txt2img"
+  },
+  "reference_asset_ids": [],
+  "reference_asset_paths": [],
+  "variants": [
+    "v001.png"
+  ],
+  "selected_variant": null,
+  "rating": null,
+  "quick_label": null,
+  "feedback_reasons": [],
+  "notes": "",
+  "tags": [],
+  "status": "draft",
+  "mask_data": {
+    "buildable_mask": null,
+    "blocked_mask": null,
+    "poi_anchor_mask": null,
+    "navigation_mask": null
+  },
+  "export_flags": {
+    "include_in_classifier": false,
+    "include_in_lora": false,
+    "include_in_ranking": false,
+    "caption": ""
+  },
+  "timestamp": 1775736616.9950035,
+  "updated_timestamp": 1775736861.5104475
+}

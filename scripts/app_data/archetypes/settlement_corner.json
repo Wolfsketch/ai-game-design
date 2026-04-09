@@ -1,0 +1,18 @@
+{
+  "archetype_id": "settlement_corner",
+  "display_name": "Settlement hoek",
+  "tile_category": "settlement",
+  "prompt_template": "square modular post-apocalyptic game tile, settlement corner piece, fences and scrap walls, semi-isometric view, post-apocalyptic camp, readable layout, Fallout-style, {extra}",
+  "negative_prompt": "vegetation, pedestal, cube base, cropped, text, watermark, lush environment",
+  "composition_notes": "Fenced corner, open road sides on 2 edges.",
+  "reference_categories": [
+    "fences",
+    "settlement_props",
+    "barrels"
+  ],
+  "default_tags": [
+    "settlement",
+    "corner",
+    "fences"
+  ]
+}

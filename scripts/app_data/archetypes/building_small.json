@@ -1,0 +1,18 @@
+{
+  "archetype_id": "building_small",
+  "display_name": "Klein gebouw",
+  "tile_category": "building",
+  "prompt_template": "square modular post-apocalyptic game tile, small ruined building, semi-isometric view, one central structure, open ground perimeter, readable game asset, Fallout-art-style, {extra}",
+  "negative_prompt": "vegetation, pedestal, cube base, cropped, text, watermark, clutter",
+  "composition_notes": "One building centered, open corners for road connectors.",
+  "reference_categories": [
+    "buildings",
+    "ruins",
+    "settlement_props"
+  ],
+  "default_tags": [
+    "building",
+    "small",
+    "ruin"
+  ]
+}

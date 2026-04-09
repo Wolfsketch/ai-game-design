@@ -1,0 +1,52 @@
+{
+  "archetype_id": "ruined_settlement",
+  "display_name": "Verwoeste nederzetting",
+  "tile_category": "settlement",
+  "prompt_template": "square modular post-apocalyptic game tile, ruined settlement, collapsed scrap buildings, fences, debris, semi-isometric view, post-apocalyptic camp, open playable ground, Fallout-art-style, {extra}",
+  "negative_prompt": "vegetation, lush, cube base, pedestal, text, watermark, tiny unreadable details",
+  "composition_notes": "1-2 ruined structures. Scattered props. Open play area in center.",
+  "reference_categories": [
+    "buildings",
+    "fences",
+    "barrels",
+    "ruins",
+    "settlement_props"
+  ],
+  "default_density": "medium",
+  "default_clutter_level": 3,
+  "open_center": true,
+  "road_role": "optional",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "open",
+      "settlement_band",
+      "road_out"
+    ],
+    "east": [
+      "open",
+      "settlement_band",
+      "road_out"
+    ],
+    "south": [
+      "open",
+      "settlement_band",
+      "road_out"
+    ],
+    "west": [
+      "open",
+      "settlement_band",
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "edge",
+    "corner",
+    "transition"
+  ],
+  "default_tags": [
+    "settlement",
+    "ruin",
+    "camp"
+  ]
+}

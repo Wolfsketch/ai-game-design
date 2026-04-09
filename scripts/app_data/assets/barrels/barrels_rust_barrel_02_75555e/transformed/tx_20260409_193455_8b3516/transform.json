@@ -1,0 +1,77 @@
+{
+  "transform_id": "tx_20260409_193455_8b3516",
+  "asset_id": "barrels_rust_barrel_02_75555e",
+  "category": "barrels",
+  "prompt": "rusted steel barrel, preserved cylindrical silhouette, slight three-quarter angle, slight top-down game prop view, stylized post-apocalyptic Fallout-like asset, muted rusty industrial palette, readable shape, centered single object, tile-ready prop, restrained stylization, pseudo-3D game object",
+  "negative_prompt": "front-facing only, distorted shape, wrong silhouette, extra rings, extra handles, extra bolts, random mechanical details, painted doodles, line-art scribbles, concept art sketch, pedestal, cube base, floor block, scene, environment, clutter, blurry, cropped, glossy clean metal, photorealistic studio render, wrong color palette",
+  "target_style": "fallout_like_small_asset",
+  "target_view": "angled_game_asset",
+  "preset_id": "barrel_small_prop",
+  "strength": 0.12,
+  "steps": 25,
+  "guidance": 7.5,
+  "num_variants_requested": 3,
+  "variants": [
+    {
+      "variant_index": 0,
+      "filename": "variant_000.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_193455_8b3516\\variants\\variant_000.png",
+      "review_status": "pending",
+      "scores": {
+        "identity_preservation_score": 50,
+        "style_match_score": 50,
+        "tile_compatibility_score": 50,
+        "readability_score": 50,
+        "silhouette_score": 50,
+        "overall_score": 50
+      },
+      "quick_label": "neutral",
+      "reason_tags": [],
+      "notes": "",
+      "export_tags": [],
+      "approved": false
+    },
+    {
+      "variant_index": 1,
+      "filename": "variant_001.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_193455_8b3516\\variants\\variant_001.png",
+      "review_status": "pending",
+      "scores": {
+        "identity_preservation_score": 50,
+        "style_match_score": 50,
+        "tile_compatibility_score": 50,
+        "readability_score": 50,
+        "silhouette_score": 50,
+        "overall_score": 50
+      },
+      "quick_label": "neutral",
+      "reason_tags": [],
+      "notes": "",
+      "export_tags": [],
+      "approved": false
+    },
+    {
+      "variant_index": 2,
+      "filename": "variant_002.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_193455_8b3516\\variants\\variant_002.png",
+      "review_status": "pending",
+      "scores": {
+        "identity_preservation_score": 50,
+        "style_match_score": 50,
+        "tile_compatibility_score": 50,
+        "readability_score": 50,
+        "silhouette_score": 50,
+        "overall_score": 50
+      },
+      "quick_label": "neutral",
+      "reason_tags": [],
+      "notes": "",
+      "export_tags": [],
+      "approved": false
+    }
+  ],
+  "review_status": "pending",
+  "approved_variant_index": null,
+  "timestamp": 1775756095.3141632,
+  "updated_timestamp": 1775756115.6054413
+}

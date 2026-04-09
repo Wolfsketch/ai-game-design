@@ -1,0 +1,10 @@
+{
+  "archetype_id": "free_form",
+  "display_name": "Vrij (geen archetype)",
+  "tile_category": "mixed",
+  "prompt_template": "{extra}",
+  "negative_prompt": "",
+  "composition_notes": "Geen archetype-structuur. Volledige vrije prompt.",
+  "reference_categories": [],
+  "default_tags": []
+}

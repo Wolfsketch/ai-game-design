@@ -1,0 +1,45 @@
+{
+  "archetype_id": "dry_plain",
+  "display_name": "Droge vlakte",
+  "tile_category": "terrain",
+  "prompt_template": "square modular post-apocalyptic game tile, open wasteland, cracked dry ground, semi-isometric view, minimal props, dust and ash, Fallout-art-style, {extra}",
+  "negative_prompt": "buildings, vegetation, water, fences, text, watermark, cropped",
+  "composition_notes": "Mostly open ground. Max 2 small props. No centre structures.",
+  "reference_categories": [
+    "rocks",
+    "debris",
+    "barrels"
+  ],
+  "default_density": "sparse",
+  "default_clutter_level": 1,
+  "open_center": true,
+  "road_role": "none",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "open",
+      "wasteland_plain"
+    ],
+    "east": [
+      "open",
+      "wasteland_plain"
+    ],
+    "south": [
+      "open",
+      "wasteland_plain"
+    ],
+    "west": [
+      "open",
+      "wasteland_plain"
+    ]
+  },
+  "tile_role_suggestions": [
+    "center",
+    "transition"
+  ],
+  "default_tags": [
+    "terrain",
+    "open",
+    "wasteland"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "archetype_id": "mixed_settlement_industrial",
+  "display_name": "Gemengd settlement/industrieel",
+  "tile_category": "mixed",
+  "prompt_template": "square modular post-apocalyptic game tile, settlement mixed with industrial ruins, scrap shelters next to collapsed factory pieces, semi-isometric view, Fallout-art-style, readable layout, {extra}",
+  "negative_prompt": "vegetation, lush, cube base, pedestal, text, watermark, incomprehensible clutter",
+  "composition_notes": "Half industrial, half settlement character. Clear distinction zones.",
+  "reference_categories": [
+    "buildings",
+    "industrial",
+    "barrels",
+    "fences",
+    "ruins",
+    "settlement_props"
+  ],
+  "default_density": "medium",
+  "default_clutter_level": 3,
+  "open_center": true,
+  "road_role": "optional",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "industrial_edge",
+      "settlement_band",
+      "open"
+    ],
+    "east": [
+      "industrial_edge",
+      "settlement_band",
+      "open",
+      "road_out"
+    ],
+    "south": [
+      "settlement_band",
+      "open",
+      "road_out"
+    ],
+    "west": [
+      "settlement_band",
+      "industrial_edge",
+      "open"
+    ]
+  },
+  "tile_role_suggestions": [
+    "transition",
+    "center",
+    "mixed"
+  ],
+  "default_tags": [
+    "mixed",
+    "settlement",
+    "industrial"
+  ]
+}

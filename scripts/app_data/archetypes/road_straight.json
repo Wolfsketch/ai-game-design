@@ -1,0 +1,18 @@
+{
+  "archetype_id": "road_straight",
+  "display_name": "Rechte weg",
+  "tile_category": "road",
+  "prompt_template": "square modular post-apocalyptic game tile, cracked asphalt road running left to right, semi-isometric view, tileable edges, minimal props, Fallout-style, {extra}",
+  "negative_prompt": "buildings, vegetation, pedestal, noise, watermark, cropped, border clipping",
+  "composition_notes": "Road left-to-right, tileable sides, 1-2 small props max.",
+  "reference_categories": [
+    "roads",
+    "cars",
+    "barrels"
+  ],
+  "default_tags": [
+    "road",
+    "straight",
+    "modular"
+  ]
+}

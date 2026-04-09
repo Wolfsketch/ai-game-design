@@ -1,0 +1,44 @@
+{
+  "archetype_id": "road_edge",
+  "display_name": "Weg rand",
+  "tile_category": "road",
+  "prompt_template": "square modular post-apocalyptic game tile, road along one edge, open wasteland on the opposite side, semi-isometric view, Fallout-art-style, readable, {extra}",
+  "negative_prompt": "vegetation, text, watermark, cropped, pedestal",
+  "composition_notes": "Road on one side, open wasteland on other. Good transition tile.",
+  "reference_categories": [
+    "roads",
+    "barrels",
+    "debris",
+    "rocks"
+  ],
+  "default_density": "low",
+  "default_clutter_level": 1,
+  "open_center": true,
+  "road_role": "secondary",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "road_out"
+    ],
+    "east": [
+      "open",
+      "wasteland_plain"
+    ],
+    "south": [
+      "open",
+      "wasteland_plain"
+    ],
+    "west": [
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "edge",
+    "transition"
+  ],
+  "default_tags": [
+    "road",
+    "edge",
+    "transition"
+  ]
+}

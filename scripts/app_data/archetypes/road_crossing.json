@@ -1,0 +1,40 @@
+{
+  "archetype_id": "road_crossing",
+  "display_name": "Wegkruising",
+  "tile_category": "road",
+  "prompt_template": "square modular post-apocalyptic game tile, crossroads intersection, cracked asphalt, semi-isometric view, post-apocalyptic, roads connecting on all four sides, Fallout-art-style, {extra}",
+  "negative_prompt": "buildings, vegetation, dead end, text, watermark, cropped",
+  "composition_notes": "Four-way crossing. All four edge exits must be road_out.",
+  "reference_categories": [
+    "roads",
+    "barrels",
+    "debris"
+  ],
+  "default_density": "low",
+  "default_clutter_level": 2,
+  "open_center": true,
+  "road_role": "primary",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "road_out"
+    ],
+    "east": [
+      "road_out"
+    ],
+    "south": [
+      "road_out"
+    ],
+    "west": [
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "road"
+  ],
+  "default_tags": [
+    "road",
+    "crossing",
+    "modular"
+  ]
+}

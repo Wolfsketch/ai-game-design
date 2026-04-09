@@ -1,0 +1,17 @@
+{
+  "archetype_id": "open_terrain",
+  "display_name": "Open terrein",
+  "tile_category": "open_terrain",
+  "prompt_template": "square modular post-apocalyptic game tile, open wasteland terrain, cracked dry ground, few scattered props, semi-isometric view, {extra}",
+  "negative_prompt": "buildings, vegetation, water, text, watermark, cropped, border clipping",
+  "composition_notes": "Mostly open ground, 1-2 small props max.",
+  "reference_categories": [
+    "barrels",
+    "other"
+  ],
+  "default_tags": [
+    "terrain",
+    "open",
+    "wasteland"
+  ]
+}

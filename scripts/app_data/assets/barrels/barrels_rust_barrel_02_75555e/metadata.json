@@ -1,0 +1,30 @@
+{
+  "asset_id": "barrels_rust_barrel_02_75555e",
+  "display_name": "Rust Barrel 02",
+  "category": "barrels",
+  "original_filename": "rust_barrel_02",
+  "safe_stem": "rust_barrel_02",
+  "source_filename": "source",
+  "source_path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\source",
+  "transformed_paths": [],
+  "preview_paths": [],
+  "tags": [
+    "barrel",
+    "rust",
+    "metal",
+    "industrial",
+    "post_apocalyptic",
+    "fallout",
+    "prop"
+  ],
+  "style_notes": "rusted steel barrel, worn metal, fallout style, post-apocalyptic prop, semi-isometric game asset, readable silhouette, no pedestal, no thick base, centered object, transparent background, suitable for modular tile placement",
+  "scale_hint": "tiny_prop",
+  "allowed_archetypes": [],
+  "allowed_tile_roles": [
+    "any"
+  ],
+  "status": "raw",
+  "source": "uploaded",
+  "added_timestamp": 1775735635.6402724,
+  "updated_timestamp": 1775735635.640273
+}

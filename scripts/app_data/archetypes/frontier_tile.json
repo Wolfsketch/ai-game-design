@@ -1,0 +1,51 @@
+{
+  "archetype_id": "frontier_tile",
+  "display_name": "Frontiergebied",
+  "tile_category": "terrain",
+  "prompt_template": "square modular post-apocalyptic game tile, frontier borderland, sparse ruined structures, open ground, distant horizon feel, semi-isometric view, Fallout-art-style, {extra}",
+  "negative_prompt": "dense clutter, lush, text, watermark, cube base, pedestal",
+  "composition_notes": "Open feel. 1 landmark structure optional. Good for map edges.",
+  "reference_categories": [
+    "ruins",
+    "rocks",
+    "debris",
+    "barrels"
+  ],
+  "default_density": "low",
+  "default_clutter_level": 2,
+  "open_center": true,
+  "road_role": "optional",
+  "poi_role": "none",
+  "allowed_edge_patterns": {
+    "north": [
+      "open",
+      "wasteland_plain",
+      "cliff_low"
+    ],
+    "east": [
+      "open",
+      "wasteland_plain",
+      "cliff_low"
+    ],
+    "south": [
+      "open",
+      "wasteland_plain",
+      "road_out"
+    ],
+    "west": [
+      "open",
+      "wasteland_plain",
+      "road_out"
+    ]
+  },
+  "tile_role_suggestions": [
+    "edge",
+    "corner",
+    "transition"
+  ],
+  "default_tags": [
+    "frontier",
+    "terrain",
+    "edge"
+  ]
+}

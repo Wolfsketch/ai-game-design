@@ -1,0 +1,50 @@
+{
+  "archetype_id": "fortified_outpost",
+  "display_name": "Versterkte uitpost",
+  "tile_category": "settlement",
+  "prompt_template": "square modular post-apocalyptic game tile, fortified outpost, sandbag walls, watchtower, scrap fences, semi-isometric view, defensive position, open entrance, Fallout-art-style, {extra}",
+  "negative_prompt": "vegetation, lush, pedestal, cube base, text, watermark, clutter chaos",
+  "composition_notes": "Fortified perimeter. 1 clear entrance edge. Watchtower optional center.",
+  "reference_categories": [
+    "fences",
+    "buildings",
+    "settlement_props",
+    "barrels"
+  ],
+  "default_density": "high",
+  "default_clutter_level": 3,
+  "open_center": false,
+  "road_role": "optional",
+  "poi_role": "secondary",
+  "allowed_edge_patterns": {
+    "north": [
+      "blocked",
+      "settlement_band",
+      "road_out"
+    ],
+    "east": [
+      "blocked",
+      "settlement_band",
+      "road_out"
+    ],
+    "south": [
+      "blocked",
+      "settlement_band",
+      "road_out"
+    ],
+    "west": [
+      "blocked",
+      "settlement_band"
+    ]
+  },
+  "tile_role_suggestions": [
+    "corner",
+    "edge",
+    "settlement"
+  ],
+  "default_tags": [
+    "outpost",
+    "fortified",
+    "settlement"
+  ]
+}

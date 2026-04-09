@@ -1,0 +1,10 @@
+{
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "prompt": "square modular post-apocalyptic game tile, clear readable layout, one small ruined shack cluster, one road segment, one bunker, large open ground space, low clutter, centered composition, clean outer edges, visible underside, pedestal, cube base, cropped objects, noisy clutter, tiny unreadable props, floating diorama, cut off edges, text, watermark",
+  "negative_prompt": "square modular post-apocalyptic game tile, clear readable layout, one small ruined shack cluster, one road segment, one bunker, large open ground space, low clutter, centered composition, clean outer edges",
+  "steps": 30,
+  "guidance_scale": 8.0,
+  "width": 768,
+  "height": 768,
+  "timestamp": 1775671543.9664116
+}

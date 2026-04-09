@@ -1,0 +1,137 @@
+{
+  "transform_id": "tx_20260409_191746_59ee00",
+  "asset_id": "barrels_rust_barrel_02_75555e",
+  "category": "barrels",
+  "prompt": "rusted steel barrel, preserved cylindrical silhouette, semi-isometric angled game prop, post-apocalyptic Fallout-like style, muted rusty industrial palette, readable shape, centered single object, tile-ready asset, transparent background, restrained stylization",
+  "negative_prompt": "rusted steel barrel, preserved cylindrical silhouette, semi-isometric angled game prop, post-apocalyptic Fallout-like style, muted rusty industrial palette, readable shape, centered single object, tile-ready asset, transparent background, restrained stylization",
+  "target_style": "fallout_like_small_asset",
+  "target_view": "angled_game_asset",
+  "preset_id": "barrel_small_prop",
+  "strength": 0.24,
+  "steps": 25,
+  "guidance": 7.5,
+  "num_variants_requested": 3,
+  "variants": [
+    {
+      "variant_index": 0,
+      "filename": "variant_000.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_191746_59ee00\\variants\\variant_000.png",
+      "review_status": "reviewed",
+      "scores": {
+        "identity_preservation_score": 23,
+        "style_match_score": 0,
+        "tile_compatibility_score": 0,
+        "readability_score": 31,
+        "silhouette_score": 30,
+        "overall_score": 20
+      },
+      "quick_label": "bad",
+      "reason_tags": [
+        "lost_reference_identity",
+        "wrong_shape",
+        "wrong_material_palette",
+        "too_illustrative",
+        "too_photo_like",
+        "artifact_heavy",
+        "random_drawn_details",
+        "wrong_angle",
+        "not_tile_ready",
+        "not_fallout_style",
+        "not_readable",
+        "too_much_noise",
+        "bad_centering",
+        "unusable_output",
+        "extra_details_not_requested",
+        "poor_game_asset_conversion"
+      ],
+      "notes": "Just same barrel with now BAD quality",
+      "export_tags": [
+        "transformed_bad"
+      ],
+      "approved": false,
+      "rejected_path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\rejected\\rejected_tx_20260409_191746_59ee00_v000.png"
+    },
+    {
+      "variant_index": 1,
+      "filename": "variant_001.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_191746_59ee00\\variants\\variant_001.png",
+      "review_status": "reviewed",
+      "scores": {
+        "identity_preservation_score": 23,
+        "style_match_score": 0,
+        "tile_compatibility_score": 0,
+        "readability_score": 31,
+        "silhouette_score": 30,
+        "overall_score": 20
+      },
+      "quick_label": "bad",
+      "reason_tags": [
+        "lost_reference_identity",
+        "wrong_shape",
+        "wrong_material_palette",
+        "too_illustrative",
+        "too_photo_like",
+        "artifact_heavy",
+        "random_drawn_details",
+        "wrong_angle",
+        "not_tile_ready",
+        "not_fallout_style",
+        "not_readable",
+        "too_much_noise",
+        "bad_centering",
+        "unusable_output",
+        "extra_details_not_requested",
+        "poor_game_asset_conversion"
+      ],
+      "notes": "Just same barrel with now BAD quality",
+      "export_tags": [
+        "transformed_bad"
+      ],
+      "approved": false,
+      "rejected_path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\rejected\\rejected_tx_20260409_191746_59ee00_v001.png"
+    },
+    {
+      "variant_index": 2,
+      "filename": "variant_002.png",
+      "path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\transformed\\tx_20260409_191746_59ee00\\variants\\variant_002.png",
+      "review_status": "reviewed",
+      "scores": {
+        "identity_preservation_score": 25,
+        "style_match_score": 0,
+        "tile_compatibility_score": 0,
+        "readability_score": 31,
+        "silhouette_score": 30,
+        "overall_score": 20
+      },
+      "quick_label": "bad",
+      "reason_tags": [
+        "lost_reference_identity",
+        "wrong_shape",
+        "wrong_material_palette",
+        "too_illustrative",
+        "too_photo_like",
+        "artifact_heavy",
+        "random_drawn_details",
+        "wrong_angle",
+        "not_tile_ready",
+        "not_fallout_style",
+        "not_readable",
+        "too_much_noise",
+        "bad_centering",
+        "unusable_output",
+        "extra_details_not_requested",
+        "poor_game_asset_conversion"
+      ],
+      "notes": "Just same barrel with now BAD quality",
+      "export_tags": [
+        "transformed_bad"
+      ],
+      "approved": false,
+      "rejected_path": "assets\\barrels\\barrels_rust_barrel_02_75555e\\rejected\\rejected_tx_20260409_191746_59ee00_v002.png"
+    }
+  ],
+  "review_status": "reviewed",
+  "approved_variant_index": null,
+  "timestamp": 1775755066.1640465,
+  "updated_timestamp": 1775755667.1325753
+}
