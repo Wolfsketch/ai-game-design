@@ -851,7 +851,7 @@ def _render_composition_panel(archetype: Optional[Dict[str, Any]] = None) -> Dic
     c1, c2 = st.columns(2)
     with c1:
         center_openness: float = st.slider(
-            "Center openheid", 0.0, 1.0, float(defaults["center_openness"]),
+            "Center openheid", 0.0, 1.0, float(defaults.get("center_openness", 0.5)),
             step=0.1, key="comp_center_open",
             help="0.0 = vol structuren · 1.0 = volledig open"
         )

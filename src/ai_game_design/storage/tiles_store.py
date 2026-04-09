@@ -114,16 +114,30 @@ def load_tile_project(tile_id: str) -> Dict[str, Any]:
     return load_json_safe(_tile_project_json(tile_id), {})
 
 
-def list_tile_projects() -> List[Dict[str, Any]]:
-    """Return all projects, newest first."""
+def list_tile_projects(
+    status_filter: Optional[str] = None,
+    archetype_filter: Optional[str] = None,
+    role_filter: Optional[str] = None,
+    tag_filter: Optional[str] = None,
+) -> List[Dict[str, Any]]:
+    """Return all projects, newest first, with optional filters."""
     if not TILE_PROJECTS_DIR.exists():
         return []
     projects = []
     for d in sorted(TILE_PROJECTS_DIR.iterdir(), reverse=True):
         if d.is_dir() and (d / "project.json").exists():
             p = load_json_safe(d / "project.json", {})
-            if p:
-                projects.append(p)
+            if not p:
+                continue
+            if status_filter and p.get("status") != status_filter:
+                continue
+            if archetype_filter and p.get("archetype_id") != archetype_filter:
+                continue
+            if role_filter and p.get("tile_role") != role_filter:
+                continue
+            if tag_filter and tag_filter not in p.get("tags", []):
+                continue
+            projects.append(p)
     return projects
 
 

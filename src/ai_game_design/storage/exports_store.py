@@ -141,8 +141,69 @@ def save_export_manifest(manifest: Dict[str, Any], name_stem: Optional[str] = No
     return path
 
 
+def _count_assets(status_filter: Optional[tuple] = None) -> int:
+    """Count asset metadata.json files, optionally filtered by status."""
+    if not ASSETS_DIR.exists():
+        return 0
+    count = 0
+    for meta_path in ASSETS_DIR.glob("*/*/metadata.json"):
+        if status_filter is None:
+            count += 1
+        else:
+            m = load_json_safe(meta_path, {})
+            if m.get("status") in status_filter:
+                count += 1
+    return count
+
+
 def get_dataset_stats() -> Dict[str, int]:
-    """Quick headcount of training-set files."""
+    """Headcount of training files, tile projects, and golden sets."""
+    from ai_game_design.paths import (
+        TILE_PROJECTS_DIR, GOLDEN_TILES_DIR, GOLDEN_ASSETS_DIR,
+    )
+    from ai_game_design.utils.json_io import load_json_safe
+
     good_count = len(list(TRAINING_GOOD_DIR.glob("*.png"))) if TRAINING_GOOD_DIR.exists() else 0
     bad_count  = len(list(TRAINING_BAD_DIR.glob("*.png")))  if TRAINING_BAD_DIR.exists() else 0
-    return {"good": good_count, "bad": bad_count, "total": good_count + bad_count}
+
+    total_projects = rated = approved = lora_candidates = 0
+    if TILE_PROJECTS_DIR.exists():
+        for d in TILE_PROJECTS_DIR.iterdir():
+            pj = d / "project.json"
+            if not (d.is_dir() and pj.exists()):
+                continue
+            p = load_json_safe(pj, {})
+            if not p:
+                continue
+            total_projects += 1
+            if p.get("rating") is not None:
+                rated += 1
+            if p.get("status") in ("approved", "exported"):
+                approved += 1
+            ef = p.get("export_flags", {})
+            if ef.get("include_in_lora") or ef.get("lora_approved"):
+                lora_candidates += 1
+
+    golden_tiles  = len(list(GOLDEN_TILES_DIR.glob("*.png")))  if GOLDEN_TILES_DIR.exists() else 0
+    golden_assets = len(list(GOLDEN_ASSETS_DIR.glob("*.png"))) if GOLDEN_ASSETS_DIR.exists() else 0
+
+    return {
+        # legacy keys
+        "good":  good_count,
+        "bad":   bad_count,
+        "total": good_count + bad_count,
+        # tile project counts
+        "total_projects":  total_projects,
+        "rated":           rated,
+        "approved":        approved,
+        "lora_candidates": lora_candidates,
+        # training files
+        "training_good": good_count,
+        "training_bad":  bad_count,
+        # golden sets
+        "golden_tiles":  golden_tiles,
+        "golden_assets": golden_assets,
+        # asset counts (legacy smoke-test keys)
+        "total_assets":    _count_assets(),
+        "approved_assets": _count_assets(status_filter=("approved", "transformed", "golden")),
+    }

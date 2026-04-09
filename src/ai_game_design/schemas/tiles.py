@@ -24,11 +24,28 @@ def default_tile_scores() -> Dict[str, int]:
 
 def default_composition() -> Dict[str, Any]:
     return {
-        "focal_point":    "center",     # center | north | south | east | west | spread
-        "density":        "medium",     # sparse | low | medium | high | dense
-        "border_clear":   True,         # soft / empty perimeter for tiling
-        "theme_elements": [],           # free-text list
-        "notes":          "",
+        # ── legacy / UI fields ──────────────────────────────────────────
+        "center_openness":           0.5,
+        "clutter_amount":            2,
+        "num_main_structures":       1,
+        "open_center":               True,
+        "allow_road":                False,
+        "road_direction":            "east_west",
+        "allow_settlement":          False,
+        "settlement_density":        "low",
+        "allow_poi":                 False,
+        "poi_zone":                  None,
+        "playable_area_priority":    True,
+        "preferred_prop_categories": [],
+        "forbidden_categories":      [],
+        "industrial_intensity":      0,
+        "ruined_intensity":          2,
+        # ── additional schema fields ────────────────────────────────────
+        "focal_point":               "center",
+        "density":                   "medium",
+        "border_clear":              True,
+        "theme_elements":            [],
+        "notes":                     "",
     }
 
 
