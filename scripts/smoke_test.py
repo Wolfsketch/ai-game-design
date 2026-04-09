@@ -19,6 +19,8 @@ from typing import Any, Dict, List
 
 # Ensure tile_data is importable from the scripts/ directory
 sys.path.insert(0, str(Path(__file__).parent))
+# Ensure new ai_game_design package is importable directly
+sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 import tile_data as td
 
@@ -521,9 +523,111 @@ def cleanup(keep: bool) -> None:
 # Entry point
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Section 12 — New package direct import checks
+# ---------------------------------------------------------------------------
+
+def test_new_package_imports() -> None:
+    print("\n── 12. New package direct imports ───────────────────────────────")
+
+    try:
+        from ai_game_design.paths import DATA_DIR as _DD, ensure_data_dirs as _ed
+        check("ai_game_design.paths importable", True)
+    except Exception as exc:
+        check("ai_game_design.paths importable", False, str(exc))
+        return
+
+    try:
+        from ai_game_design.constants import TRAINING_JOB_TYPES, BACKEND_NAMES
+        check("TRAINING_JOB_TYPES present", isinstance(TRAINING_JOB_TYPES, list) and len(TRAINING_JOB_TYPES) > 0)
+        check("BACKEND_NAMES present", isinstance(BACKEND_NAMES, list) and len(BACKEND_NAMES) > 0)
+    except Exception as exc:
+        check("ai_game_design.constants importable", False, str(exc))
+
+    try:
+        from ai_game_design.backends.registry import backend_names, list_available_backends
+        names = backend_names()
+        check("backend_names() returns list", isinstance(names, list))
+        check("at least 5 backends registered", len(names) >= 5, f"got {len(names)}: {names}")
+        avail = list_available_backends()
+        check("list_available_backends() runs", isinstance(avail, list))
+    except Exception as exc:
+        check("ai_game_design.backends.registry importable", False, str(exc))
+
+    try:
+        from ai_game_design.schemas.generation import GenerationRequest, GenerationResult
+        result = GenerationResult.failure("test_backend", "smoke test error")
+        check("GenerationResult.failure() works", result.success is False)
+        check("GenerationResult error_message set", result.error_message == "smoke test error")
+        check("GenerationResult backend_name set", result.backend_name == "test_backend")
+        req = GenerationRequest(prompt="a barrel", width=512, height=512, steps=10, guidance_scale=7.0)
+        check("GenerationRequest instantiates", req.prompt == "a barrel")
+    except Exception as exc:
+        check("ai_game_design.schemas.generation importable", False, str(exc))
+
+    try:
+        from ai_game_design.schemas.assets import AssetMetadata
+        meta = AssetMetadata(
+            asset_id="test_barrels_abc123",
+            display_name="test",
+            category="barrels",
+        )
+        serialized = meta.to_dict()
+        restored = AssetMetadata.from_dict(serialized)
+        check("AssetMetadata round-trip", restored.asset_id == meta.asset_id)
+        check("AssetMetadata category round-trip", restored.category == meta.category)
+    except Exception as exc:
+        check("ai_game_design.schemas.assets importable", False, str(exc))
+
+    try:
+        from ai_game_design.schemas.transforms import TransformRecord, default_transform_scores
+        scores = default_transform_scores()
+        check("default_transform_scores() returns dict", isinstance(scores, dict))
+        check("overall_score key present", "overall_score" in scores)
+    except Exception as exc:
+        check("ai_game_design.schemas.transforms importable", False, str(exc))
+
+    try:
+        from ai_game_design.schemas.tiles import TileProject, default_tile_scores
+        scores = default_tile_scores()
+        check("default_tile_scores() returns dict", isinstance(scores, dict))
+        check("tile overall_score key present", "overall_score" in scores)
+    except Exception as exc:
+        check("ai_game_design.schemas.tiles importable", False, str(exc))
+
+    try:
+        from ai_game_design.schemas.training_jobs import TrainingJobConfig, TrainingJobStatus
+        from ai_game_design.constants import TRAINING_JOB_TYPES
+        for jt in TRAINING_JOB_TYPES:
+            cfg = TrainingJobConfig(job_id=f"test_{jt}", job_type=jt)
+            errs = cfg.validate()
+            check(f"TrainingJobConfig valid for type={jt}", len(errs) == 0, str(errs) if errs else "")
+    except Exception as exc:
+        check("ai_game_design.schemas.training_jobs importable", False, str(exc))
+
+    try:
+        from ai_game_design.presets.archetypes import BUILTIN_ARCHETYPES, seed_archetypes
+        check("12 built-in archetypes", len(BUILTIN_ARCHETYPES) == 12,
+              f"got {len(BUILTIN_ARCHETYPES)}")
+    except Exception as exc:
+        check("ai_game_design.presets.archetypes importable", False, str(exc))
+
+    try:
+        from ai_game_design.presets.asset_types import ASSET_TYPE_PRESETS
+        check("7 asset type presets", len(ASSET_TYPE_PRESETS) == 7,
+              f"got {len(ASSET_TYPE_PRESETS)}")
+        first = next(iter(ASSET_TYPE_PRESETS.values()))
+        check("recommended_backends field present", "recommended_backends" in first,
+              f"keys: {list(first.keys())}")
+    except Exception as exc:
+        check("ai_game_design.presets.asset_types importable", False, str(exc))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Smoke test for the tile pipeline.")
     parser.add_argument("--keep", action="store_true", help="Keep generated test data on disk.")
+    parser.add_argument("--new-only", action="store_true",
+                        help="Run only the new-package import checks (Section 12).")
     args = parser.parse_args()
 
     td.ensure_data_dirs()
@@ -533,19 +637,23 @@ if __name__ == "__main__":
     print("  Tile Pipeline Smoke Test")
     print("=" * 60)
 
-    asset_id = test_asset_save_flow()
-    test_normalization_flow(asset_id)
-    transform_id = test_transform_metadata(asset_id)
-    test_variant_save_and_review(asset_id, transform_id)
-    test_training_copy(asset_id, transform_id)
-    test_approved_filter(asset_id, transform_id)
-    tile_id = test_tile_project_creation(asset_id)
-    test_tile_scoring(tile_id)
-    test_golden_marking(asset_id, tile_id)
-    test_export_manifest(tile_id)
-    test_dataset_stats()
+    if args.new_only:
+        test_new_package_imports()
+    else:
+        asset_id = test_asset_save_flow()
+        test_normalization_flow(asset_id)
+        transform_id = test_transform_metadata(asset_id)
+        test_variant_save_and_review(asset_id, transform_id)
+        test_training_copy(asset_id, transform_id)
+        test_approved_filter(asset_id, transform_id)
+        tile_id = test_tile_project_creation(asset_id)
+        test_tile_scoring(tile_id)
+        test_golden_marking(asset_id, tile_id)
+        test_export_manifest(tile_id)
+        test_dataset_stats()
+        test_new_package_imports()
 
-    cleanup(args.keep)
+        cleanup(args.keep)
 
     failed = summarise()
     sys.exit(1 if failed else 0)
